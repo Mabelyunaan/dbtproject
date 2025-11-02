@@ -1,0 +1,10 @@
+WITH raw_reviews AS (
+SELECT * FROM {{ source ('airbnb','reviews')}} 
+)
+
+SELECT 
+DATE AS REVIEW_DATE,
+COMMENTS AS REVIEW_TEXT,
+SENTIMENT AS REVIEW_SENTIMENT
+
+FROM raw_reviews
